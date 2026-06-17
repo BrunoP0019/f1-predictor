@@ -1,0 +1,21 @@
+# FastF1 cache -- large, regenerable, shouldn't go in git
+data/raw/fastf1_cache/
+
+# Raw + processed data -- large CSVs, regenerate via scripts instead of committing
+# (comment these out if you want a small sample committed for reviewers to run the app without re-pulling data)
+data/raw/*.csv
+data/processed/*.csv
+
+# Trained models -- regenerate via train_model.py
+# (consider committing a small final version so the deployed app doesn't need retraining)
+models/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
